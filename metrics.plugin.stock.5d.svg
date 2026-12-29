@@ -26,7 +26,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M6 2a.75.75 0 01.696.471L10 10.731l1.304-3.26A.75.75 0 0112 7h3.25a.75.75 0 010 1.5h-2.742l-1.812 4.528a.75.75 0 01-1.392 0L6 4.77 4.696 8.03A.75.75 0 014 8.5H.75a.75.75 0 010-1.5h2.742l1.812-4.529A.75.75 0 016 2z"/>
                             </svg>
-                            Valued at 151.95 USD
+                            Valued at 151.28 USD
                         </div>
                     </section>
                     <section>
@@ -38,9 +38,9 @@
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M3.47 7.78a.75.75 0 010-1.06l4.25-4.25a.75.75 0 011.06 0l4.25 4.25a.75.75 0 01-1.06 1.06L9 4.81v7.44a.75.75 0 01-1.5 0V4.81L4.53 7.78a.75.75 0 01-1.06 0z"/>
+                                <path fill-rule="evenodd" d="M13.03 8.22a.75.75 0 010 1.06l-4.25 4.25a.75.75 0 01-1.06 0L3.47 9.28a.75.75 0 011.06-1.06l2.97 2.97V3.75a.75.75 0 011.5 0v7.44l2.97-2.97a.75.75 0 011.06 0z"/>
                             </svg>
-                            +1.19 USD (+0.78%)
+                            -0.67 USD (-0.44%)
                         </div>
                     </section>
                 </div>
@@ -48,57 +48,33 @@
                     <svg xmlns="http://www.w3.org/2000/svg" width="480" height="200">
                         <g transform="translate(10,155)" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle">
                             <path class="domain" stroke="rgba(127, 127, 127, .8)" d="M10.5,0.5H460.5"/>
-                            <g class="tick" opacity="1" transform="translate(16.420089751484134,0)">
-                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">12 PM</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(51.940628260388934,0)">
-                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Sat 19</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(87.46116676929374,0)">
-                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">12 PM</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(122.98170527819855,0)">
-                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Dec 20</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(158.50224378710334,0)">
-                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">12 PM</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(194.02278229600816,0)">
-                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Mon 21</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(229.54332080491295,0)">
-                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">12 PM</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(265.0638593138177,0)">
+                            <g class="tick" opacity="1" transform="translate(34.737976294345735,0)">
                                 <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
                                 <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Tue 22</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(300.58439782272256,0)">
-                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">12 PM</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(336.10493633162736,0)">
+                            <g class="tick" opacity="1" transform="translate(95.97075851164023,0)">
                                 <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
                                 <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Wed 23</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(371.6254748405321,0)">
-                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">12 PM</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(407.14601334943694,0)">
+                            <g class="tick" opacity="1" transform="translate(157.2035407289347,0)">
                                 <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
                                 <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Thu 24</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(442.66655185834173,0)">
+                            <g class="tick" opacity="1" transform="translate(218.43632294622918,0)">
                                 <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
-                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">12 PM</text>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Fri 25</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(279.6691051635237,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Sat 26</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(340.90188738081815,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Dec 27</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(402.1346695981126,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Mon 28</text>
                             </g>
                         </g>
                         <g transform="translate(10,10)" fill="none" font-size="10" font-family="sans-serif" text-anchor="start">
@@ -119,8 +95,8 @@
                                 <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">0</text>
                             </g>
                         </g>
-                        <path transform="translate(10,10)" d="M10,14.148L23.32,13.464L26.28,12.745L29.24,12.483L32.2,12.629L35.16,12.656L38.12,12.594L41.08,12.656L42.56,12.638L236.443,11.999L239.403,11.936L242.364,12.078L245.324,11.923L248.284,11.87L251.244,11.745L254.204,11.617L255.684,11.572L307.485,12.105L310.445,12.576L313.405,12.785L316.365,12.372L319.325,12.323L322.285,12.256L325.245,12.087L326.725,12.141L332.645,11.759L365.205,11.999L371.125,11.741L378.526,12.016L381.486,11.972L384.446,11.772L387.406,11.474L390.366,11.398L393.326,11.288L396.286,11.079L397.766,11.075L448.087,10.604L449.567,10.089L452.527,10L455.487,10.031L458.447,NaNL459.927,10.071L460,10.071" fill="transparent" stroke="#87ceeb" stroke-width="2"/>
-                        <path transform="translate(10,10)" d="M10,145L23.32,145L26.28,145L29.24,145L32.2,145L35.16,145L38.12,145L41.08,145L42.56,145L236.443,145L239.403,145L242.364,145L245.324,145L248.284,145L251.244,145L254.204,145L255.684,145L307.485,145L310.445,145L313.405,145L316.365,145L319.325,145L322.285,145L325.245,145L326.725,145L332.645,145L365.205,145L371.125,145L378.526,145L381.486,145L384.446,145L387.406,145L390.366,145L393.326,145L396.286,145L397.766,145L448.087,145L449.567,145L452.527,145L455.487,145L458.447,145L459.927,145L460,145L460,10.071L459.927,10.071L458.447,NaNL455.487,10.031L452.527,10L449.567,10.089L448.087,10.604L397.766,11.075L396.286,11.079L393.326,11.288L390.366,11.398L387.406,11.474L384.446,11.772L381.486,11.972L378.526,12.016L371.125,11.741L365.205,11.999L332.645,11.759L326.725,12.141L325.245,12.087L322.285,12.256L319.325,12.323L316.365,12.372L313.405,12.785L310.445,12.576L307.485,12.105L255.684,11.572L254.204,11.617L251.244,11.745L248.284,11.87L245.324,11.923L242.364,12.078L239.403,11.936L236.443,11.999L42.56,12.638L41.08,12.656L38.12,12.594L35.16,12.656L32.2,12.629L29.24,12.483L26.28,12.745L23.32,13.464L10,14.148Z" fill="rgba(88, 166, 255, .1)"/>
+                        <path transform="translate(10,10)" d="M10,11.999L12.551,11.936L15.103,12.078L17.654,11.923L20.205,11.87L22.757,11.745L25.308,11.617L26.584,11.572L71.233,12.105L73.784,12.576L76.336,12.785L78.887,12.372L81.438,12.323L83.99,12.256L86.541,12.087L87.817,12.141L92.919,11.759L120.984,11.999L126.087,11.741L132.466,12.016L135.017,11.972L137.568,11.772L140.12,11.474L142.671,11.398L145.222,11.288L147.774,11.079L149.049,11.075L192.423,10.604L193.698,10.089L196.25,10L198.801,10.031L201.352,NaNL202.628,10.071L438.629,10.844L441.181,11.004L443.732,10.795L446.284,10.759L448.835,10.564L451.386,10.56L453.938,10.595L455.213,10.622L457.765,10.622L460,10.622" fill="transparent" stroke="#87ceeb" stroke-width="2"/>
+                        <path transform="translate(10,10)" d="M10,145L12.551,145L15.103,145L17.654,145L20.205,145L22.757,145L25.308,145L26.584,145L71.233,145L73.784,145L76.336,145L78.887,145L81.438,145L83.99,145L86.541,145L87.817,145L92.919,145L120.984,145L126.087,145L132.466,145L135.017,145L137.568,145L140.12,145L142.671,145L145.222,145L147.774,145L149.049,145L192.423,145L193.698,145L196.25,145L198.801,145L201.352,145L202.628,145L438.629,145L441.181,145L443.732,145L446.284,145L448.835,145L451.386,145L453.938,145L455.213,145L457.765,145L460,145L460,10.622L457.765,10.622L455.213,10.622L453.938,10.595L451.386,10.56L448.835,10.564L446.284,10.759L443.732,10.795L441.181,11.004L438.629,10.844L202.628,10.071L201.352,NaNL198.801,10.031L196.25,10L193.698,10.089L192.423,10.604L149.049,11.075L147.774,11.079L145.222,11.288L142.671,11.398L140.12,11.474L137.568,11.772L135.017,11.972L132.466,12.016L126.087,11.741L120.984,11.999L92.919,11.759L87.817,12.141L86.541,12.087L83.99,12.256L81.438,12.323L78.887,12.372L76.336,12.785L73.784,12.576L71.233,12.105L26.584,11.572L25.308,11.617L22.757,11.745L20.205,11.87L17.654,11.923L15.103,12.078L12.551,11.936L10,11.999Z" fill="rgba(88, 166, 255, .1)"/>
                     </svg>
                 </div>
             </section>
